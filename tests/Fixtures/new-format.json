@@ -1,0 +1,9 @@
+{
+  "profile": {
+    "username": "fixture-user",
+    "likes": 121000,
+    "display_name": "Fixture User",
+    "bio": "A local response fixture."
+  },
+  "revision": 11
+}
